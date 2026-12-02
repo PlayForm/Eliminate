@@ -35,7 +35,7 @@
 		"prepublishOnly": "Build 'Source/**/*.ts' --ESBuild Source/Variable/ESBuild.ts"
 	},
 	"dependencies": {
-		"@playform/pipe": "0.1.6",
+		"@playform/pipe": "0.1.7",
 		"commander": "15.1.0",
 		"deepmerge-ts": "8.0.2",
 		"typescript": "7.0.2"
