@@ -37,7 +37,7 @@
 	"dependencies": {
 		"@playform/pipe": "0.1.7",
 		"commander": "15.1.0",
-		"deepmerge-ts": "8.0.2",
+		"deepmerge-ts": "8.0.3",
 		"typescript": "7.0.2"
 	},
 	"devDependencies": {
